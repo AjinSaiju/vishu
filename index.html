@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: #fff8dc;
+        }
+
+        /* Top Banner */
+        .header-img {
+            width: 100%;
+            max-height: 300px;
+            object-fit: cover;
+        }
+
+        /* Images */
+        .image-container {
+            padding: 10px;
+        }
+
+        .image-container img {
+            width: 100%;
+            max-width: 600px;
+            margin: 15px auto;
+            display: block;
+            border-radius: 10px;
+        }
+
+        /* Bottom Image */
+        #bottomImage {
+            display: none;
+            width: 95%;
+            max-width: 700px;
+            margin: 30px auto;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- 🌼 Banner Image -->
+    <img class="header-img" src="images/banner.jpg" alt="Happy Vishu">
+
+    <!-- 🎵 Background Music -->
+    <audio id="bgMusic" loop>
+        <source  src ="https://github.com/athul4815/Nijo/raw/refs/heads/main/images/audio.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- 📸 Vishu Images -->
+    <div class="image-container">
+        <img src="https://raw.githubusercontent.com/athul4815/Nijo/refs/heads/main/images/1.jpg">
+        <img src="https://raw.githubusercontent.com/athul4815/Nijo/refs/heads/main/images/5.jpg">
+        <img src="https://raw.githubusercontent.com/athul4815/Nijo/refs/heads/main/images/3.jpg">
+        <img src="https://raw.githubusercontent.com/athul4815/Nijo/refs/heads/main/images/4.jpg">
+        <img src="https://raw.githubusercontent.com/athul4815/Nijo/refs/heads/main/images/2.jpg">
+        <img src="https://raw.githubusercontent.com/athul4815/Nijo/refs/heads/main/images/6.jpg">
+        <img src="https://raw.githubusercontent.com/athul4815/Nijo/refs/heads/main/images/7.jpg">
+        <img src="https://raw.githubusercontent.com/athul4815/Nijo/refs/heads/main/images/8.jpg">
+        <img src="https://raw.githubusercontent.com/athul4815/Nijo/refs/heads/main/images/9.jpg">
+        <img src="https://raw.githubusercontent.com/athul4815/Nijo/refs/heads/main/images/10.jpg">
+        <img src="https://raw.githubusercontent.com/athul4815/Nijo/refs/heads/main/images/11.jpg">
+        
+        
+<a href="upi://pay?pa=nijoxavier01-1@oksbi&pn=Nijo%20Joseph&aid=uGICAgMCLzvOzGQ" target="_blank">
+    <img src="https://raw.githubusercontent.com/athul4815/Nijo/refs/heads/main/images/12.jpg" alt="Pay via UPI">
+</a>
+<h3> soniyaa ponnotte</h3>
+
+    </div>
+
+    <!-- 🎇 Bottom Image -->
+    <img id="bottomImage" src="images/final.jpg" alt="Special Vishu">
+
+    <script>
+        // Show bottom image on scroll
+        window.onscroll = function() {
+            let scrollTop = document.documentElement.scrollTop;
+            let windowHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+
+            if (scrollTop >= windowHeight) {
+                document.getElementById("bottomImage").style.display = "block";
+            }
+        };
+
+        // Play music after 3 seconds
+        setTimeout(function() {
+            document.getElementById("bgMusic").play();
+        }, 3000);
+
+        // Mobile autoplay fix
+        document.addEventListener("click", function() {
+            document.getElementById("bgMusic").play();
+        });
+    </script>
+
+</body>
+</html>
